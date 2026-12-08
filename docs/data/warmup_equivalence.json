@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "original_formal_rows": 3600,
+  "accelerated_formal_rows": 3600,
+  "compared_fields": [
+    "sim_time",
+    "active",
+    "pending",
+    "queue",
+    "mean_speed_mps",
+    "arrived",
+    "teleports",
+    "collisions",
+    "phase"
+  ],
+  "mismatch_count": 0,
+  "examples": [],
+  "scope": "same seed101 SUMO traffic at every 0.05s formal step; camera framing differs; not a comparison of wall-clock performance"
+}

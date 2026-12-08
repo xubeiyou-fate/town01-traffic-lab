@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f7f4">
+    <title>Town01 交通实验台</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="replay.css">
+    <link rel="stylesheet" href="timing.css">
+    <link rel="stylesheet" href="results.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到主要内容</a>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="#replay" aria-label="Town01 交通实验台首页">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="brand-copy">
+            <span class="brand-name">Town<span>01</span></span>
+            <span class="brand-caption">交通实验台</span>
+          </span>
+        </a>
+        <nav class="site-nav" aria-label="实验台导航">
+          <a href="#replay" data-view-link="replay" aria-current="page">联动演示</a>
+          <a href="#routes" data-view-link="routes">路线与车流</a>
+          <a href="#timing" data-view-link="timing">配时与绿波</a>
+          <a href="#results" data-view-link="results">方案对比</a>
+          <a href="#evidence" data-view-link="evidence">报告与数据</a>
+        </nav>
+        <a class="report-link" href="report/town01-report.pdf" target="_blank" rel="noopener">
+          技术报告 <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="workspace" id="main" tabindex="-1">
+      <noscript><p class="app-error">请在浏览器中启用 JavaScript 后打开实验台。</p></noscript>
+      <p class="app-error" id="app-error" role="alert" hidden></p>
+
+      <section class="workspace-page" id="replay" aria-labelledby="replay-title">
+        <div class="page-heading">
+          <div>
+            <h1 id="replay-title" tabindex="-1">联动演示</h1>
+            <p>在同一时间轴上查看 SUMO 车辆轨迹与 CARLA 实录。</p>
+          </div>
+        </div>
+        <div id="replay-root"><p class="load-note" role="status">正在读取 Town01 场景…</p></div>
+        <div class="page-next"><a href="#routes">查看车流与路线对比 <span aria-hidden="true">→</span></a></div>
+      </section>
+
+      <section class="workspace-page" id="routes" aria-labelledby="routes-title" hidden>
+        <div class="page-heading">
+          <div>
+            <h1 id="routes-title" tabindex="-1">路线与车流</h1>
+            <p>对比五档目标车数下的在场量、均速与停驶，查看两种路线的差异。</p>
+          </div>
+          <span class="heading-detail">30 场密度实验</span>
+        </div>
+        <div id="routes-root"></div>
+        <div class="page-next"><a href="#timing">查看配时计算与绿波 <span aria-hidden="true">→</span></a></div>
+      </section>
+
+      <section class="workspace-page" id="timing" aria-labelledby="timing-title" hidden>
+        <div class="page-heading">
+          <div>
+            <h1 id="timing-title" tabindex="-1">配时与绿波</h1>
+            <p>从进口流率算出单点周期，再沿四个路口查看绿灯窗口。</p>
+          </div>
+          <a class="heading-link" href="#green-wave">跳到绿波时距图 <span aria-hidden="true">↓</span></a>
+        </div>
+        <div id="timing-root"></div>
+        <div class="page-next"><a href="#results">查看三种方案的实验结果 <span aria-hidden="true">→</span></a></div>
+      </section>
+
+      <section class="workspace-page" id="results" aria-labelledby="results-title" hidden>
+        <div class="page-heading">
+          <div>
+            <h1 id="results-title" tabindex="-1">方案对比</h1>
+            <p>按同一需求和随机种子比较三种信号控制，查看全网收益和方向差异。</p>
+          </div>
+          <span class="heading-detail">27 场固定需求实验</span>
+        </div>
+        <div id="results-root"></div>
+        <div class="page-next"><a href="#evidence">查看报告和逐场数据 <span aria-hidden="true">→</span></a></div>
+      </section>
+
+      <section class="workspace-page" id="evidence" aria-labelledby="evidence-title" hidden>
+        <div class="page-heading">
+          <div>
+            <h1 id="evidence-title" tabindex="-1">报告与数据</h1>
+            <p>核对实验安排、录像性能和逐场结果。</p>
+          </div>
+        </div>
+        <div id="evidence-root"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Town01 · SUMO 1.28.0 / CARLA 0.9.16</span>
+      <span>仿真与回放数据 · 2026 年 11 月</span>
+    </footer>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

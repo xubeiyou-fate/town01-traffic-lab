@@ -1,0 +1,9 @@
+{
+  "all_planned_experiments_finished": true,
+  "ready_for_interface": true,
+  "density_runs": 30,
+  "fixed_runs": 27,
+  "gpu_runs": 11,
+  "decoded_all_videos_this_audit": true,
+  "historical_failed_or_congested_runs_preserved": true
+}

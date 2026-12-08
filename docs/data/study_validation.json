@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "checks": {
+    "phase_states_preserved": true,
+    "minimum_green_15_s": true,
+    "all_routes_legal_non_revisiting": true,
+    "nine_frozen_demand_files_valid": true,
+    "offset_clock_verified_at_0_05_s": true
+  },
+  "observed_green_starts": {
+    "255": [
+      60.05,
+      120.05
+    ],
+    "171": [
+      12.65,
+      72.65,
+      132.65
+    ],
+    "306": [
+      6.0,
+      66.0,
+      126.0
+    ],
+    "110": [
+      17.75,
+      77.75,
+      137.75
+    ]
+  },
+  "maximum_start_error_s": {
+    "255": 0.05000000000001137,
+    "171": 0.032538125066537305,
+    "306": 0.015301462466894122,
+    "110": 0.010125804762282087
+  }
+}
